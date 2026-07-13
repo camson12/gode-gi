@@ -1,0 +1,78 @@
+.player-list {
+  background: #f8f9fa;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.player-list-header {
+  background: #2d3436;
+  color: white;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.player-list-content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.player-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.player-item:hover {
+  transform: translateX(5px);
+}
+
+.player-item.current-player {
+  border: 2px solid #6c5ce7;
+  background: #f8f7ff;
+}
+
+.player-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.player-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.player-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #333;
+}
+
+.player-status {
+  font-size: 12px;
+  color: #666;
+}
+
+.no-players {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 20px 0;
+}
